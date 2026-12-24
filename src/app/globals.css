@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --color-burgundy: #6f1d2b;
+  --color-ivory: #f7f1e7;
+  --color-olive: #687052;
+  --color-warm-brown: #654c3d;
+  --background: var(--color-ivory);
+  --foreground: #2d2420;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Georgia, "Times New Roman", serif;
+}

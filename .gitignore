@@ -1,0 +1,21 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# local environment files
+.env*
+!.env.example
+
+# logs and tooling
+*.log
+.DS_Store
+*.tsbuildinfo
+
+# Hostinger deployment artifacts
+/deploy/
